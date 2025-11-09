@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zikr-E-Illahi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Zikr-E-Illahi</h1>
+  <h2>"...Verily! it is in the remembrance of Allah that hearts can find comfort"</h2>
+
+  <div class="top-bar">
+    <div class="left-controls">
+      <!-- <label for="age">Age:</label>
+      <select name="age" id="age">
+        <option value="1">0-7</option>
+        <option value="2">7-25</option>
+        <option value="3">Above 25</option>
+      </select> -->
+    </div>
+
+    <div class="center-controls">
+      <label for="zikr">Zikr</label>
+      <select name="zikr" id="zikr">
+        <option value="durood">Durood</option>
+        <option value="istikfar">Istikfar</option>
+        <option value="rabi">Prayer for protection</option>
+      </select>
+    </div>
+
+    <div class="right-controls">
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <div class="semi-circle">
+    <div class="counter-display-box">
+      <p id="counter">0</p>
+    </div>
+    <p class="count-label">Count</p>
+    <div class="total">
+      <p id="total-text">200</p>
+    </div>
+  </div>
+  <audio id="click" src="./accessories/each.mp3"  preload="auto">
+  </audio>
+  <audio id="complete" src="./accessories/complete.mp3" preload="auto">
+  </audio>
+  <script src="app.js"></script>
+</body>
+</html>
