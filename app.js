@@ -32,7 +32,7 @@ let currentZikr=zikr.value;
     if(current+1!==total_num){
       click_sound.currentTime=0;
       click_sound.play();}
-    if(current+1===total_num){
+    if(current===total_num){
       completet_sound.currentTime=0;
       completet_sound.play();
     }
